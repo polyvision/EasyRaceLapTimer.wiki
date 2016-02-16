@@ -12,4 +12,4 @@ official images for EasyRaceLapTimer can be found via this [link](http://www.eas
 
 **How do I install the ERLT image on a SD card?**
 
-Use a tool like [USBIT](http://www.alexpage.de/usb-image-tool/download/)to copy the image to your SD card. You need a micro SD card with >= 8GB size. 16 GB is perfect because SD cards don't have all the same size, so with 16 GB you're on the right side.
+Use a tool like [USBIT](http://www.alexpage.de/usb-image-tool/download/) to copy the image to your SD card. You need a micro SD card with >= 8GB size. 16 GB is perfect because SD cards don't have all the same size, so with 16 GB you're on the right side.
